@@ -28,125 +28,21 @@ if(isset($_POST["submit"])){
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        .navbar {
-            display: flex;
-            align-items: center;
-            background-color: #333;
-            color: white;
-            padding: 10px;
-            position: relative;
-        }
-        .navbar .left {
-            flex: 1;
-        }
-        .navbar .center {
-            flex: 2;
-            text-align: center;
-        }
-        .navbar .right {
-            flex: 1;
-            text-align: right;
-            position: relative;
-        }
-        .navbar img {
-            height: 40px; /* Altura del logo (no cambiaremos esto) */
-            cursor: pointer;
-        }
-        .navbar #menuButton {
-            width: 25px; /* Cambiar el ancho solo para bars.png */
-            height: auto; /* Mantener la proporción */
-        }
-        .banner {
-            width: 100%;
-            height: auto;
-        }
-        .videos-container {
-            display: flex;
-            justify-content: space-around;
-            padding: 20px;
-        }
-        .videos-container video {
-            width: 30%;
-            height: auto;
-        }
-        .download-button {
-            display: block;
-            margin: 20px auto;
-            padding: 10px 20px;
-            background-color: #007bff;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-            text-align: center;
-            text-decoration: none;
-        }
-        .download-button:hover {
-            background-color: #0056b3;
-        }
-        /* Menú desplegable */
-        .dropdown-menu {
-            display: none;
-            position: absolute;
-            top: 100%;
-            right: 0;
-            background-color: #444;
-            padding: 10px;
-            border-radius: 5px;
-            z-index: 1000;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        .dropdown-menu a {
-            display: block;
-            padding: 10px;
-            color: white;
-            text-decoration: none;
-            font-size: 16px;
-        }
-        .dropdown-menu a:hover {
-            background-color: #555;
-        }
-    </style>
 </head>
 <body>
-
-    <div class="navbar">
-        <div class="left"></div>
-        <div class="center">
-            <a href="index.php">
-                <img src="logonew.png" alt="Logo">
-            </a>
-        </div>
-        <div class="right">
-            <img src="bars.png" alt="Menú" id="menuButton">
-            <div class="dropdown-menu" id="dropdownMenu">
-                <a href="index.php">Inicio</a>
-                <a href="scores.php">Puntajes</a>
-                <a href="login.php">Iniciar Sesión</a>
-                <a href="registration.php">Registrarse</a>
-            </div>
-        </div>
-    </div>
-</head>
-<body>
-    <h2><font face="Arial" size="6">Login</font></h2>
+    <!-- Título "Login" con fuente Caviar Dreams -->
+    <h2><font face="Caviar Dreams" size="6">Login</font></h2>
     <table border="0" cellpadding="10" cellspacing="0" width="100%">
         <tr>
             <td valign="top">
                 <form action="" method="post" autocomplete="off">
-                    <label for="usernameemail"><font face="Arial" size="5">Username or Email:</font></label><br>
+                    <!-- Etiquetas Username/Email y Password con fuente Playfair Display -->
+                    <label for="usernameemail"><font face="Playfair Display" size="5">Username or Email:</font></label><br>
                     <input type="text" name="usernameemail" id="usernameemail" required value="" style="font-size: 18px;"><br><br>
-                    <label for="password"><font face="Arial" size="5">Password:</font></label><br>
+                    <label for="password"><font face="Playfair Display" size="5">Password:</font></label><br>
                     <input type="password" name="password" id="password" required value="" style="font-size: 18px;"><br><br>
-                    <button type="submit" name="submit" style="font-size: 18px;">Login</button>
+                    <!-- Botón Login con color verde turquesa -->
+                    <button type="submit" name="submit" style="font-size: 18px; background-color: #40E0D0; color: white; border: none; padding: 10px 20px; cursor: pointer;">Login</button>
                 </form>
                 <br>
                 <a href="registration.php"><font face="Arial" size="4">Registration</font></a>
