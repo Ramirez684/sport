@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página con Navegación y Videos</title>
+    <title>Inicio - Disoveral</title> <!-- Cambiar el título de la pestaña -->
+    <link rel="icon" href="small_logo.png" type="image/png"> <!-- Establecer el favicon -->
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -32,8 +33,12 @@
             position: relative;
         }
         .navbar img {
-            height: 40px;
+            height: 40px; /* Altura del logo (no cambiaremos esto) */
             cursor: pointer;
+        }
+        .navbar #menuButton {
+            width: 25px; /* Cambiar el ancho solo para bars.png */
+            height: auto; /* Mantener la proporción */
         }
         .banner {
             width: 100%;
@@ -91,24 +96,24 @@
 <body>
 
     <div class="navbar">
-        <div class="left">Usuario</div>
+        <div class="left"></div>
         <div class="center">
             <a href="index.php">
-                <img src="logodisv.png" alt="Logo">
+                <img src="logonew.png" alt="Logo">
             </a>
         </div>
         <div class="right">
-            <img src="logodisv.png" alt="Logo" id="menuButton">
+            <img src="bars.png" alt="Menú" id="menuButton">
             <div class="dropdown-menu" id="dropdownMenu">
-                <a href="#inicio">Inicio</a>
-                <a href="#puntajes">Puntajes</a>
-                <a href="#iniciarSesion">Iniciar Sesión</a>
-                <a href="#registrarse">Registrarse</a>
+                <a href="index.php">Inicio</a>
+                <a href="scores.php">Puntajes</a>
+                <a href="login.php">Iniciar Sesión</a>
+                <a href="registration.php">Registrarse</a>
             </div>
         </div>
     </div>
 
-    <img src="logodisv.png" class="banner" alt="Banner">
+    <img src="banner.png" class="banner" alt="Banner">
 
     <div class="videos-container">
         <video controls>
@@ -125,7 +130,8 @@
         </video>
     </div>
 
-    <a href="archivo_a_descargar.zip" class="download-button" download>Descargar</a>
+    <!-- Cambiar el botón de descarga a un enlace con texto actualizado -->
+    <a href="registration.php" class="download-button">Regístrate para obtener acceso</a>
 
     <script>
         document.getElementById('menuButton').addEventListener('click', function() {
@@ -150,4 +156,3 @@
 
 </body>
 </html>
-
