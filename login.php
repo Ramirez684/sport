@@ -31,14 +31,23 @@ if(isset($_POST["submit"])){
 </head>
 <body>
     <h2>Login</h2>
-    <form class="" action="" method="post" autocomplete="off">
-        <label for="usernameemail">Username or Email : </label>
-        <input type="text" name="usernameemail" id = "usernameemail" require value=""> <br>
-        <label for="password">Password</label>
-        <input type="password" name="password" id = "password" require value=""> <br>
-        <button type="submit" name="submit">Login</button>
-    </form>
-    <br>
-    <a href="registration.php">Registration</a>
+    <table border="0" cellpadding="10" cellspacing="0">
+        <tr>
+            <td valign="top">
+                <form action="" method="post" autocomplete="off">
+                    <label for="usernameemail">Username or Email: </label><br>
+                    <input type="text" name="usernameemail" id="usernameemail" required value=""><br><br>
+                    <label for="password">Password: </label><br>
+                    <input type="password" name="password" id="password" required value=""><br><br>
+                    <button type="submit" name="submit">Login</button>
+                </form>
+                <br>
+                <a href="registration.php">Registration</a>
+            </td>
+            <td valign="top">
+                <img src="logodisv.png" alt="Logo" width="300">
+            </td>
+        </tr>
+    </table>
 </body>
 </html>
