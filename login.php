@@ -30,21 +30,21 @@ if(isset($_POST["submit"])){
     <title>Login</title>
 </head>
 <body>
-    <h2>Login</h2>
-    <table border="0" cellpadding="10" cellspacing="0">
+    <h2><font face="Arial" size="6">Login</font></h2>
+    <table border="0" cellpadding="10" cellspacing="0" width="100%">
         <tr>
             <td valign="top">
                 <form action="" method="post" autocomplete="off">
-                    <label for="usernameemail">Username or Email: </label><br>
-                    <input type="text" name="usernameemail" id="usernameemail" required value=""><br><br>
-                    <label for="password">Password: </label><br>
-                    <input type="password" name="password" id="password" required value=""><br><br>
-                    <button type="submit" name="submit">Login</button>
+                    <label for="usernameemail"><font face="Arial" size="5">Username or Email:</font></label><br>
+                    <input type="text" name="usernameemail" id="usernameemail" required value="" style="font-size: 18px;"><br><br>
+                    <label for="password"><font face="Arial" size="5">Password:</font></label><br>
+                    <input type="password" name="password" id="password" required value="" style="font-size: 18px;"><br><br>
+                    <button type="submit" name="submit" style="font-size: 18px;">Login</button>
                 </form>
                 <br>
-                <a href="registration.php">Registration</a>
+                <a href="registration.php"><font face="Arial" size="4">Registration</font></a>
             </td>
-            <td valign="top">
+            <td valign="top" align="right">
                 <img src="logodisv.png" alt="Logo" width="300">
             </td>
         </tr>
