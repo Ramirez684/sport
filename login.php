@@ -27,20 +27,22 @@ if(isset($_POST["submit"])){
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <title>Inicio - Disoveral</title> <!-- Cambiar el título de la pestaña -->
+    <title>Iniciar Sesión - Disoveral</title> <!-- Cambiar el título de la pestaña -->
     <link rel="icon" href="small_logo.png" type="image/png"> <!-- Establecer el favicon -->
     <style>
         body {
+            color: #ffffff;
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
             background-color: #f4f4f4;
+            background: url('bg.png') no-repeat center center fixed;
+            background-size: cover;
         }
         .navbar {
             display: flex;
             align-items: center;
-            background-color: #333;
+            background-color: #000000;
             color: white;
             padding: 10px;
             position: relative;
@@ -58,43 +60,13 @@ if(isset($_POST["submit"])){
             position: relative;
         }
         .navbar img {
-            height: 40px; /* Altura del logo (no cambiaremos esto) */
+            height: 40px;
             cursor: pointer;
         }
         .navbar #menuButton {
-            width: 25px; /* Cambiar el ancho solo para bars.png */
-            height: auto; /* Mantener la proporción */
-        }
-        .banner {
-            width: 100%;
+            width: 25px;
             height: auto;
         }
-        .videos-container {
-            display: flex;
-            justify-content: space-around;
-            padding: 20px;
-        }
-        .videos-container video {
-            width: 30%;
-            height: auto;
-        }
-        .download-button {
-            display: block;
-            margin: 20px auto;
-            padding: 10px 20px;
-            background-color: #007bff;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-            text-align: center;
-            text-decoration: none;
-        }
-        .download-button:hover {
-            background-color: #0056b3;
-        }
-        /* Menú desplegable */
         .dropdown-menu {
             display: none;
             position: absolute;
@@ -116,8 +88,32 @@ if(isset($_POST["submit"])){
         .dropdown-menu a:hover {
             background-color: #555;
         }
+        label {
+            font-family: Helvetica, sans-serif;
+            color: #ffffff;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            font-size: 18px;
+            background-color: #000000;
+            color: #ffffff;
+            border: 1px solid #808080;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        input[type="text"]:focus, input[type="password"]:focus {
+            outline: none;
+            border-color: #40E0D0;
+        }
+        table {
+            width: 100%;
+            border-spacing: 20px;
+        }
+        td {
+            vertical-align: top;
+        }
     </style>
-</head>
 <body>
 
     <div class="navbar">
@@ -162,26 +158,30 @@ if(isset($_POST["submit"])){
 </body>
 </head>
 <body>
-    <!-- Título "Login" con fuente Caviar Dreams -->
-    <h2><font face="Caviar Dreams" size="6">Login</font></h2>
-    <table border="0" cellpadding="10" cellspacing="0" width="100%">
+    <!-- Título "Login" con fuente -->
+    <table border="0" cellpadding="20" cellspacing="0" width="100%">
         <tr>
             <td valign="top">
-                <form action="" method="post" autocomplete="off">
+            <br><br>
+            <img src="small_logo.png" alt="Logo" width="100"><br><br>
+            <label for="name"><font face="Georgia" size="6">INICIAR SESIÓN</font></label><br><br>
+            <form action="" method="post" autocomplete="off">
                     <!-- Etiquetas Username/Email y Password con fuente Playfair Display -->
-                    <label for="usernameemail"><font face="Playfair Display" size="5">Username or Email:</font></label><br>
+                    <label for="usernameemail">USUARIO O E-MAIL:</font></label><br>
                     <input type="text" name="usernameemail" id="usernameemail" required value="" style="font-size: 18px;"><br><br>
-                    <label for="password"><font face="Playfair Display" size="5">Password:</font></label><br>
+                    <label for="password">CONTRASEÑA:</font></label><br>
                     <input type="password" name="password" id="password" required value="" style="font-size: 18px;"><br><br>
                     <!-- Botón Login con color verde turquesa -->
-                    <button type="submit" name="submit" style="font-size: 18px; background-color: #40E0D0; color: white; border: none; padding: 10px 20px; cursor: pointer; text-align: center; text-decoration: none; border-radius: 5px; display: inline-block;">Login</button>
+                    <button type="submit" name="submit" style="font-size: 18px; background-color: #40E0D0; color: white; border: none; padding: 10px 20px; cursor: pointer; text-align: center; text-decoration: none; border-radius: 5px; display: inline-block;">INICIAR SESIÓN</button>
                     <a href="registration.php" style="font-size: 18px; background-color: #40E0D0; color: white; border: none; padding: 10px 20px; cursor: pointer; text-align: center; text-decoration: none; border-radius: 5px; display: inline-block;">Registrarse</a>
+            </form>
                 </form>
             </td>
             <td valign="top" align="right">
-                <img src="logodisv.png" alt="Logo" width="300">
+                <img src="login_banner.png" alt="Logo" width="375">
             </td>
-        </tr>
+    </tr>
     </table>
 </body>
+</head>
 </html>

@@ -23,14 +23,20 @@ if (!empty($_SESSION["id"])) {
         .navbar {
             display: flex;
             align-items: center;
-            background-color: #333;
+            background-color: #000000;
             color: white;
             padding: 10px;
             position: relative;
         }
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: url('bg.png') no-repeat center center fixed;
+            background-size: cover;
+        }
         .navbar .left {
-            flex: 1;
-            font-weight: bold; /* Hacer el texto en negrita */
+            flex: 1.05;
         }
         .navbar .center {
             flex: 2;
@@ -100,12 +106,37 @@ if (!empty($_SESSION["id"])) {
         .dropdown-menu a:hover {
             background-color: #555;
         }
+        label {
+            font-family: Helvetica, sans-serif;
+            color: #ffffff;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            font-size: 18px;
+            background-color: #000000;
+            color: #ffffff;
+            border: 1px solid #808080;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        input[type="text"]:focus, input[type="password"]:focus {
+            outline: none;
+            border-color: #40E0D0;
+        }
+        table {
+            width: 100%;
+            border-spacing: 20px;
+        }
+        td {
+            vertical-align: top;
+        }
     </style>
 </head>
 <body>
 
     <div class="navbar">
-        <div class="left">Te damos la bienvenida, <?php echo htmlspecialchars($row["name"]); ?>!</div>
+        <div class="left"><strong>Te damos la bienvenida, <?php echo htmlspecialchars($row["username"]); ?>!</strong></div>
         <div class="center">
             <a href="logged.php">
                 <img src="logonew.png" alt="Logo">
@@ -115,7 +146,7 @@ if (!empty($_SESSION["id"])) {
             <img src="bars.png" alt="Menú" id="menuButton">
             <div class="dropdown-menu" id="dropdownMenu">
                 <a href="logged.php">Inicio</a>
-                <a href="scores.php">Puntajes</a>
+                <a href="scoreslogged.php">Puntajes</a>
                 <a href="logout.php">Cerrar sesión</a>
             </div>
         </div>
